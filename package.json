@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "description": "Camera-WaterMark - offline photo watermark tool",
   "author": "shiraijikuu",
-  "license": "MIT",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "homepage": "https://github.com/shiraijikuu/camera-watermark",
   "repository": {
     "type": "git",
@@ -27,7 +27,14 @@
       "presets/**/*",
       "main.js",
       "cwm-logo.png",
-      "cwm.ico"
+      "cwm.ico",
+      "LICENSE",
+      "LICENSE-MIT",
+      "LICENSE-SCOPE.md",
+      "COMMERCIAL-WORK-PERMISSION.md",
+      "NOTICE",
+      "LICENSE-INSTALLER.txt",
+      "templates/**/*"
     ],
     "directories": {
       "output": "release"
@@ -51,14 +58,15 @@
       "icon": "cwm.ico"
     },
     "nsis": {
+      "license": "LICENSE-INSTALLER.txt",
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "warningsAsErrors": false,
-      "artifactName": "-Setup-."
+      "artifactName": "${productName}-Setup-${version}.${ext}"
     },
     "portable": {
-      "artifactName": "--Portable."
+      "artifactName": "${productName}-${version}-Portable.${ext}"
     }
   },
   "dependencies": {
