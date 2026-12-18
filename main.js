@@ -1,4 +1,4 @@
-const { app, BrowserWindow, shell, Menu, dialog } = require('electron');
+const { app, BrowserWindow, shell, Menu, dialog, screen } = require('electron');
 const { autoUpdater } = require('electron-updater');
 const path = require('path');
 
@@ -37,11 +37,13 @@ autoUpdater.on('update-not-available', () => {
 });
 
 function createWindow() {
+  const wa = screen.getPrimaryDisplay().workAreaSize;
   const win = new BrowserWindow({
-    width: 1280,
-    height: 820,
+    width: Math.min(1280, wa.width - 24),
+    height: Math.min(820, wa.height - 24),
     minWidth: 900,
     minHeight: 600,
+    center: true,
     backgroundColor: '#1a1a2e',
     title: 'Camera-WaterMark',
     icon: path.join(__dirname, 'cwm.ico'),

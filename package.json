@@ -27,8 +27,7 @@
       "presets/**/*",
       "main.js",
       "cwm-logo.png",
-      "cwm.ico",
-      "!node_modules/**/*"
+      "cwm.ico"
     ],
     "directories": {
       "output": "release"
@@ -54,7 +53,12 @@
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
-      "createDesktopShortcut": true
+      "createDesktopShortcut": true,
+      "warningsAsErrors": false,
+      "artifactName": "-Setup-."
+    },
+    "portable": {
+      "artifactName": "--Portable."
     }
   },
   "dependencies": {
@@ -62,6 +66,9 @@
     "@capacitor/browser": "^8.0.4",
     "@capacitor/cli": "^7.6.8",
     "@capacitor/core": "^8.5.0",
-    "electron-updater": "^6.8.9"
+    "electron-updater": "^6.8.9",
+    "heic2any": "^0.0.4",
+    "jszip": "^3.10.2",
+    "piexifjs": "^1.0.6"
   }
 }
