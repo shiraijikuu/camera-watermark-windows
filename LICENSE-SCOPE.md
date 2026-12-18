@@ -12,8 +12,8 @@ Camera-WaterMark Windows（Electron 31 + 单文件 HTML5 Canvas 内核）的授�
 ## 1. 生效版本与 Commit 边界
 
 - **历史 MIT 范围**：迁移提交之前的全部提交、Tag（`v3.0`、`v3.0-build12` 等）与已发布 Release（含 NSIS 安装包、便携版及自动更新产物）继续按 MIT 授权；不重写历史、不删除旧 Release/Tag。
-- **新生效范围**：迁移提交（hash 确认文本并提交后补登）起的自研代码适用 PolyForm Noncommercial License 1.0.0 + 商用作品额外许可。
-- 本地迁移前基线：`5fb0feb5e6b4e92f8c39717d169a6d1de37ea4ac`（2026-09-10）。2026-12-18 经临时 SOCKS 代理 fetch 核对，`origin/main` 与本地为 0/0；新拉取的 `v3.0-build17`～`v3.0-build20` 标签均指向该提交，build17–20 的实际内核/更新通道改动仍主要存在于工作区，提交时需与许可修改分组确认。
+- **新生效范围**：许可证迁移提交 `794d4b7`（annotated tag `license-polyform-20261218`）起的自研代码适用 PolyForm Noncommercial License 1.0.0 + 商用作品额外许可；前一提交 `a21f2e6` 为 build20 功能、SW 缓存与 Windows 打包同步。
+- 迁移前基线：`5fb0feb5e6b4e92f8c39717d169a6d1de37ea4ac`。旧 `v3.0-build17`～`v3.0-build20` 标签保留在原提交，不移动、不删除；build20 工作区内核已在 `a21f2e6` 中补提交到 `main`。
 - 新许可自包含迁移提交的下一个 Windows 发布版本起在 Release 说明中注明；当前 `package.json` 版本仍为 `3.0.0`，不代表已发布的新版本号。
 
 ## 2. 授权范围（精确路径）
